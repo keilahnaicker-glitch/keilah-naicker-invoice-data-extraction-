@@ -1,0 +1,6 @@
+{
+  "name": "H9loop Invoice Data Extraction Agent",
+  "description": "Structured supplier invoice extraction, deterministic code validation, confidence-based human review routing, and Google Sheets ledger integration for H9loop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
